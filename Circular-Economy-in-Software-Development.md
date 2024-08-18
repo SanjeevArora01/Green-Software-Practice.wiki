@@ -14,3 +14,5 @@ And then there’s open-source software – the ultimate expression of the shari
 But let’s not forget about the hardware – the silent soldiers running your software. These devices deserve some love too. Proper disposal and recycling are crucial to shrinking our digital footprint. After all, what good is clean code if it’s running on a machine that’s destined for the dump? A clear conscience is just as important as a clean code, and the circular economy demands both.
 
 So, are you ready to don the cape of a software sustainability superhero? It’s time to ditch those disposable habits and embrace a circular mindset. Together, we can build a digital world that’s not just cutting-edge, but also kind to our planet. The future is in your hands – let’s make it sustainable.
+
+#digitalcarbonfootprint #carbonawarecomputing #sustainability #climatechange #sustainabledevelopment #ESG #Sustainablengineering #greencode #greensoftware #GHG #carbonneutral #netzero #operationalcarbon #embodiedcarbon #carbonintensity #carbondioxideequivalent #CO2e #softwarecarbonintensity
