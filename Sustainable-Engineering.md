@@ -13,3 +13,6 @@ Inclusive UI/UX: Designing user interfaces and experiences that are accessible t
 Security and Governance: Implementing robust security measures and governance practices to protect data and ensure compliance with regulations. This supports the long-term sustainability and trustworthiness of software systems, providing peace of mind for users and developers alike.
 
 By embracing these principles, sustainable engineering is paving the way for a future where technology and environmental stewardship go hand in hand.
+
+#digitalcarbonfootprint #carbonawarecomputing #sustainability #climatechange #sustainabledevelopment #ESG #Sustainablengineering #greencode #greensoftware #GHG #carbonneutral #netzero #operationalcarbon #embodiedcarbon #carbonintensity #carbondioxideequivalent #CO2e #softwarecarbonintensity
+
