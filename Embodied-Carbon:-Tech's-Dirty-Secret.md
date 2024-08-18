@@ -1,0 +1,7 @@
+We often celebrate technology as a driver of progress and sustainability, but there's a less discussed aspect to its environmental impact: embodied carbon. This term refers to the total greenhouse gas emissions generated across the entire lifecycle of a technology product, from the extraction of raw materials to its eventual disposal or recycling.
+
+It's a complex issue that extends far beyond the energy consumed while devices are in operation. The production of hardware, including the mining of essential minerals, the energy-intensive manufacturing processes, and the transportation of products globally, contribute significantly to embodied carbon emissions.
+
+Moreover, the software powering these devices also carries an environmental footprint. The development, testing, and maintenance of software require energy, and the hardware infrastructure supporting these processes contributes to overall emissions.
+
+Understanding and addressing embodied carbon is crucial for building a truly sustainable tech industry. It requires a holistic approach that considers the entire lifecycle of technology products, from the extraction of raw materials to the end of their useful life. By focusing on reducing embodied carbon, we can create a more environmentally responsible digital future.
