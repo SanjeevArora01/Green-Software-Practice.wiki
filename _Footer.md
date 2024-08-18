@@ -1,0 +1,1 @@
+#digitalcarbonfootprint #carbonawarecomputing #sustainability #climatechange #sustainabledevelopment #ESG #Sustainablengineering #greencode #greensoftware #GHG #carbonneutral #netzero #operationalcarbon #embodiedcarbon #carbonintensity #carbondioxideequivalent #CO2e #softwarecarbonintensity
